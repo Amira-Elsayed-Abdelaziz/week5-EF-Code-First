@@ -1,0 +1,6 @@
+@week5_EF_Code_First_HostAddress = http://localhost:5297
+
+GET {{week5_EF_Code_First_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H7EQqft99Bk=",
+  "success": true,
+  "projectFilePath": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\week5-EF Code First.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Amira Abdelaziz\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Amira Abdelaziz\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
