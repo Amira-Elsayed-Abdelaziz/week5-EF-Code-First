@@ -1,7 +1,48 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF Code First\\",
-  "Documents": [],
+  "WorkspaceRootPath": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182456_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:week5-EF Code First\\Migrations\\20261208182456_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182320_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:week5-EF Code First\\Migrations\\20261208182320_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\models\\employeeproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\models\\employeeproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208180940_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:week5-EF Code First\\Migrations\\20261208180940_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|e:\\study\\projects\\.net fullstack\\week5-ef-code-first\\week5-ef code first\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3577C1-005B-74CF-58BB-0F84EF03C05B}|week5-EF Code First\\week5-EF Code First.csproj|solutionrelative:week5-ef code first\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,15 +50,146 @@
       "DocumentGroups": [
         {
           "DockedWidth": 11,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261208182456_init.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182456_init.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Migrations\\20261208182456_init.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182456_init.cs",
+              "RelativeToolTip": "week5-EF Code First\\Migrations\\20261208182456_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:24:56.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261208182320_init2.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182320_init2.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Migrations\\20261208182320_init2.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208182320_init2.cs",
+              "RelativeToolTip": "week5-EF Code First\\Migrations\\20261208182320_init2.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:23:20.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\appsettings.json",
+              "RelativeDocumentMoniker": "week5-EF Code First\\appsettings.json",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\appsettings.json",
+              "RelativeToolTip": "week5-EF Code First\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-08T17:40:20.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "week5-EF Code First\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:36:49.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Program.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Program.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Program.cs",
+              "RelativeToolTip": "week5-EF Code First\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:44:44.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Models\\Employee.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Employee.cs",
+              "RelativeToolTip": "week5-EF Code First\\Models\\Employee.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:31:42.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Department.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Models\\Department.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Department.cs",
+              "RelativeToolTip": "week5-EF Code First\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:31:08.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeProject.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\EmployeeProject.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Models\\EmployeeProject.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\EmployeeProject.cs",
+              "RelativeToolTip": "week5-EF Code First\\Models\\EmployeeProject.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:32:11.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20261208180940_init.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208180940_init.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Migrations\\20261208180940_init.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Migrations\\20261208180940_init.cs",
+              "RelativeToolTip": "week5-EF Code First\\Migrations\\20261208180940_init.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:09:40.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Project.cs",
+              "DocumentMoniker": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "week5-EF Code First\\Models\\Project.cs",
+              "ToolTip": "E:\\Study\\Projects\\.NET Fullstack\\week5-EF-Code-First\\week5-EF Code First\\Models\\Project.cs",
+              "RelativeToolTip": "week5-EF Code First\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:33:27.928Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 11,
           "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }

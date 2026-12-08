@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("week5-EF Code First")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a736f4f98dc482b21581941661d48c251c533037")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95d22c7da072b79301c1b14dcb94fc4868e2ab90")]
 [assembly: System.Reflection.AssemblyProductAttribute("week5-EF Code First")]
 [assembly: System.Reflection.AssemblyTitleAttribute("week5-EF Code First")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
